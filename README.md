@@ -29,7 +29,7 @@ Kali Linux · Metasploitable 2 · VirtualBox · Nessus Essentials · Nmap · Wir
 
 ## Languages
 
-English (native) · Spanish (fluent) · Haitian Creole (basic)
+English (native) · Spanish (fluent) · Mandarin (learning)
 
 ## Connect
 
